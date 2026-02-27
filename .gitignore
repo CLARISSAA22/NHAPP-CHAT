@@ -1,0 +1,4 @@
+
+*.hprof
+realtime_src/
+local.properties
